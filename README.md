@@ -1,9 +1,15 @@
 # AI Contract Helper: working demo
 
+**Read the proposal first: [Proposal.md](Proposal.md)**
+
+Live app: https://ai-contract-demo-coco.streamlit.app/
+Source: https://github.com/cocockt/ai_contract_helper
+
 This is a small, real, end-to-end prototype of the two-track idea described in
-`Proposal.md`: automate the standard NDA path, and for anything with redlines,
-use a deterministic diff plus a real LLM call to sort known changes from new
-ones, so Legal only spends their attention on the 20% that actually needs it.
+[Proposal.md](Proposal.md): automate the standard NDA path, and for anything
+with redlines, use a deterministic diff plus a real LLM call to sort known
+changes from new ones, so Legal only spends their attention on the 20% that
+actually needs it.
 
 Everything in this folder was actually run. `output/run_log.txt` is the
 unedited terminal output from the last execution, and `output/comparison_table.md`

@@ -16,9 +16,10 @@ what is real and what is still simulated.
 
 I also wrapped the same pipeline in a small web interface (`app.py`, built
 with Streamlit) so it can actually be clicked through rather than only read
-about, live at [link to be added once deployed]. Pick a contract, press
-Run Review, and watch the real diff and real AI classification happen in
-front of you, with the same fail-safe behaviour described below.
+about, live at https://ai-contract-demo-coco.streamlit.app/. Pick a contract,
+press Run Review, and watch the real diff and real AI classification happen
+in front of you, with the same fail-safe behaviour described below. The
+source code is also on GitHub at https://github.com/cocockt/ai_contract_helper.
 
 ## The Problem
 
