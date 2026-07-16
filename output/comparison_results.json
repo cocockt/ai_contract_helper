@@ -1,0 +1,55 @@
+[
+  {
+    "contract": "contract_A_standard.txt",
+    "fast_tracked": true,
+    "rows": [],
+    "needs_human_review": false
+  },
+  {
+    "contract": "contract_B_known_changes.txt",
+    "fast_tracked": false,
+    "rows": [
+      {
+        "change_summary": "by, and construed in accordance with, the laws of England and Wales, and the Par...  ->  by, and construed in accordance with, the laws of the State of New York, and the...",
+        "old_text": "by, and construed in accordance with, the laws of England and Wales, and the Parties\nsubmit to the exclusive jurisdiction of the courts of England and Wales.",
+        "new_text": "by, and construed in accordance with, the laws of the State of New York, and the Parties\nsubmit to the exclusive jurisdiction of the courts of the State of New York.",
+        "match": "known",
+        "playbook_source": "PB-01",
+        "suggested_response": "Accept New York or Delaware law as an alternative if the counterparty is a US entity with no UK presence. Otherwise counter-propose England and Wales, or as a fallback, offer a neutral jurisdiction such as Ireland.",
+        "confidence": 90,
+        "reasoning": "Governing law and jurisdiction changed from England and Wales to New York, matching PB-01 exactly.",
+        "needs_human_review": false
+      },
+      {
+        "change_summary": "Either Party may terminate this Agreement upon thirty (30) days' written notice ...  ->  Either Party may terminate this Agreement upon sixty (60) days' written notice t...",
+        "old_text": "Either Party may terminate this Agreement upon thirty (30) days' written notice to the",
+        "new_text": "Either Party may terminate this Agreement upon sixty (60) days' written notice to the",
+        "match": "known",
+        "playbook_source": "PB-02",
+        "suggested_response": "Accept up to 90 days' notice. Notice period changes alone carry no material risk and can be approved without escalation.",
+        "confidence": 97,
+        "reasoning": "Termination notice period changed from 30 to 60 days, matching PB-02 exactly and within the acceptable range.",
+        "needs_human_review": false
+      }
+    ],
+    "needs_human_review": false
+  },
+  {
+    "contract": "contract_C_novel_change.txt",
+    "fast_tracked": false,
+    "rows": [
+      {
+        "change_summary": "10. ENTIRE AGREEMENT...  ->  10. INDEMNITY\nNotwithstanding any other provision of this Agreement, NorthGate s...",
+        "old_text": "10. ENTIRE AGREEMENT",
+        "new_text": "10. INDEMNITY\nNotwithstanding any other provision of this Agreement, NorthGate shall indemnify and hold\nharmless the Counterparty, its officers, directors, employees, and subcontractors from and\nagainst any and all losses, damages, liabilities, and costs of any kind, without limitation\nand regardless of cause, arising from or in connection with this Agreement or the disclosure\nof any Confidential Information, whether or not such loss arises from NorthGate's own\nnegligence, breach, or wilful misconduct.\n\n11. ENTIRE AGREEMENT",
+        "match": "new",
+        "playbook_source": null,
+        "suggested_response": null,
+        "confidence": 3,
+        "reasoning": "This inserts a broad one-sided indemnity clause covering own negligence and wilful misconduct, which is not addressed by any playbook entry.",
+        "needs_human_review": true
+      }
+    ],
+    "needs_human_review": true
+  }
+]

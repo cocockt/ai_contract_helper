@@ -1,0 +1,48 @@
+{
+  "playbook_name": "NorthGate Security Ltd - Legal Playbook (dummy, for demo purposes only)",
+  "note": "Fictional playbook built for this demo. In a real deployment this would be built with PortSwigger's actual in-house legal team based on their real precedent and risk appetite.",
+  "entries": [
+    {
+      "id": "PB-01",
+      "pattern": "Governing law changed from England and Wales to a different jurisdiction (e.g. a US state)",
+      "standard_response": "Accept New York or Delaware law as an alternative if the counterparty is a US entity with no UK presence. Otherwise counter-propose England and Wales, or as a fallback, offer a neutral jurisdiction such as Ireland.",
+      "risk_level": "low",
+      "auto_approvable": false
+    },
+    {
+      "id": "PB-02",
+      "pattern": "Termination notice period changed (e.g. from 30 days to 60 or 90 days)",
+      "standard_response": "Accept up to 90 days' notice. Notice period changes alone carry no material risk and can be approved without escalation.",
+      "risk_level": "low",
+      "auto_approvable": true
+    },
+    {
+      "id": "PB-03",
+      "pattern": "Term (contract duration) changed (e.g. from 2 years to 1, 3, or 5 years)",
+      "standard_response": "Accept 1 to 5 years. Confirm the confidentiality survival period (Section 4) is at least as long as the term.",
+      "risk_level": "low",
+      "auto_approvable": true
+    },
+    {
+      "id": "PB-04",
+      "pattern": "Confidentiality survival period changed (e.g. from 3 years to 5 years, or made perpetual for trade secrets only)",
+      "standard_response": "Accept up to 5 years for general Confidential Information. Perpetual survival is only acceptable if expressly limited to information that qualifies as a trade secret under applicable law.",
+      "risk_level": "low",
+      "auto_approvable": false
+    },
+    {
+      "id": "PB-05",
+      "pattern": "Counterparty requests a mutual liability cap (e.g. capped at fees paid or a fixed sum) for breach of the Agreement",
+      "standard_response": "Acceptable in principle provided the cap is mutual (applies to both parties equally) and is not lower than a nominal fixed sum agreed with Legal. Escalate if the cap is one-sided.",
+      "risk_level": "medium",
+      "auto_approvable": false
+    },
+    {
+      "id": "PB-06",
+      "pattern": "Non-solicitation of employees clause added",
+      "standard_response": "Acceptable if mutual and limited to 12 months, with a standard carve-out for responses to general job advertisements not specifically targeted at the other party's staff.",
+      "risk_level": "medium",
+      "auto_approvable": false
+    }
+  ]
+}

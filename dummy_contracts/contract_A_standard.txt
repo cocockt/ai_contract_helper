@@ -1,0 +1,66 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of the Effective Date
+between NorthGate Security Ltd, a company registered in England and Wales with its
+registered office at 1 Grove Park, Knutsford, Cheshire, WA16 8QG ("NorthGate"), and the
+counterparty identified in the signature block below ("Counterparty"), each a "Party" and
+together the "Parties".
+
+1. PURPOSE
+The Parties wish to explore a potential business relationship (the "Purpose") and, in
+connection with the Purpose, each Party may disclose certain confidential information to
+the other.
+
+2. CONFIDENTIAL INFORMATION
+"Confidential Information" means any non-public information disclosed by one Party (the
+"Disclosing Party") to the other (the "Receiving Party"), whether in writing, orally, or by
+inspection, that is designated as confidential or that should reasonably be understood to
+be confidential given the nature of the information and the circumstances of disclosure.
+
+3. OBLIGATIONS
+The Receiving Party shall:
+(a) use the Confidential Information solely for the Purpose;
+(b) protect the Confidential Information using the same degree of care it uses to protect
+    its own confidential information, and no less than a reasonable degree of care;
+(c) not disclose the Confidential Information to any third party without the Disclosing
+    Party's prior written consent, except to employees and professional advisers who have
+    a need to know and are bound by confidentiality obligations at least as protective as
+    this Agreement.
+
+4. TERM AND SURVIVAL
+This Agreement shall remain in effect for two (2) years from the Effective Date. The
+confidentiality obligations in Section 3 shall survive for three (3) years following
+disclosure of the relevant Confidential Information.
+
+5. NO LICENCE
+Nothing in this Agreement grants either Party any licence, right, or interest in the other
+Party's Confidential Information, intellectual property, or other proprietary rights, except
+the limited right to use Confidential Information for the Purpose.
+
+6. RETURN OR DESTRUCTION
+Upon the Disclosing Party's written request, the Receiving Party shall promptly return or
+destroy all Confidential Information and confirm such destruction in writing.
+
+7. NO WARRANTY
+All Confidential Information is provided "as is". Neither Party makes any warranty,
+express or implied, regarding the accuracy or completeness of its Confidential Information.
+
+8. GOVERNING LAW
+This Agreement and any dispute arising out of or in connection with it shall be governed
+by, and construed in accordance with, the laws of England and Wales, and the Parties
+submit to the exclusive jurisdiction of the courts of England and Wales.
+
+9. TERMINATION
+Either Party may terminate this Agreement upon thirty (30) days' written notice to the
+other Party. Termination shall not affect obligations that have already accrued.
+
+10. ENTIRE AGREEMENT
+This Agreement constitutes the entire agreement between the Parties regarding its
+subject matter and supersedes all prior discussions and agreements on that subject.
+
+SIGNATURE BLOCK
+
+For NorthGate Security Ltd:                    For Counterparty:
+Name: _______________________                  Name: _______________________
+Title: _______________________                 Title: _______________________
+Date: _______________________                  Date: _______________________
